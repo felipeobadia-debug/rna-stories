@@ -2,6 +2,10 @@
 
 Story de bom dia publicado de segunda a sábado às 7:20 (domingo sem story, pedido do Obadia em 08/11/2026) (America/Sao_Paulo) no Instagram da RNA (@rnamanipulacao), via Metricool (blogId 7545319). Autorizado pelo Obadia em 04/11/2026: conferir às 7:00 e, se estiver tudo certo, publicar sem consultá-lo.
 
+> **Atualização 03/12/2026 (Chefe): rotina BOM DIA RNA.** O bom dia agora sai só às segundas, quartas e sextas, às 9:00 (America/Sao_Paulo), publicado automaticamente pelo Metricool. Linha editorial: segunda força/coragem/determinação; quarta saúde/prevenção/autocuidado; sexta hidratação/descanso/equilíbrio/moderação. Tom em rodízio (inspiradora → provocativa → educativa), interação escrita no campo `apoio` (convite para responder no direct) e registro de cada publicação em `historico-bom-dia.md`. Onde as regras abaixo divergirem, vale esta atualização (e o prompt da tarefa agendada).
+>
+> **Assinatura (desde 04/12/2026):** campo `"assinatura"` do JSON (texto fixo: "RNA | Sua melhor versão está aqui."). Os modelos `templates/rna-story.html` e `templates/rna-story-video.html` (via `tools/render.js` e `tools/render-video.js`) exibem esse texto discreto no rodapé, logo abaixo do logo; no vídeo ele aparece aos 4,1 s. Sem o campo, nada aparece.
+
 ## Passo a passo
 Padrão desde 06/11/2026 (pedido do Obadia): o story sai ANIMADO (vídeo MP4 de 8 s). A imagem JPG continua sendo gerada, mas só é postada em último caso.
 

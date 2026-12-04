@@ -1,5 +1,5 @@
 // Uso: node tools/render-video.js AAAA-MM-DD
-// Lê stories/AAAA-MM-DD.json ({frase, apoio, tema: bordo|branco|preto, destaque?, autor?, obra?, tag?, hana?, icone?, selo?}) e gera stories/AAAA-MM-DD.mp4
+// Lê stories/AAAA-MM-DD.json ({frase, apoio, tema: bordo|branco|preto, destaque?, autor?, obra?, tag?, assinatura?, hana?, icone?, selo?}) e gera stories/AAAA-MM-DD.mp4
 // (story animado de 8 s, 1080x1920, 30 fps, H.264 + faixa de áudio silenciosa).
 // Usa o modelo templates/rna-story-video.html e o HyperFrames (versão fixa, sem telemetria).
 // Precisa de: playwright (NODE_PATH=$(npm root -g)), npx e ffmpeg.
@@ -55,6 +55,7 @@ const build = fs_ => tpl
   .replaceAll('{{AUTOR}}', j.autor ? esc('— ' + j.autor + (j.obra ? ', ' + j.obra : '')) : '')
   .replaceAll('{{FRASE_HTML}}', fraseHtml)
   .replaceAll('{{APOIO}}', esc(j.apoio))
+  .replaceAll('{{ASSINATURA}}', esc(j.assinatura || ''))
   .replaceAll('{{FS}}', String(fs_));
 const index = path.join(dir, 'index.html');
 

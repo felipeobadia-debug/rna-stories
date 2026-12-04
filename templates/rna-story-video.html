@@ -101,6 +101,12 @@
       #root.comhana #logo { top: 1530px; width: 140px; margin-left: -70px; }
       #root.comhana #logo img { width: 140px; }
       #root.comhana #glow { top: 1280px; }
+      /* Assinatura (campo "assinatura" do JSON), discreta, logo abaixo do logo. */
+      #sig { position: absolute; left: 96px; right: 96px; top: 1590px; text-align: center; font-size: 26px; letter-spacing: .08em; color: var(--ink-soft); opacity: .9; }
+      #sig:empty { display: none; }
+      #root.branco #sig { color: #9a7a2e; }
+      #root.comselo #sig { top: 1630px; font-size: 24px; }
+      #root.comhana #sig { top: 1716px; font-size: 24px; }
     </style>
   </head>
   <body>
@@ -128,6 +134,7 @@
       </div>
 
       <div id="line" class="clip" data-start="0" data-duration="8" data-track-index="3"></div>
+      <div id="sig" class="clip" data-start="0" data-duration="8" data-track-index="7">{{ASSINATURA}}</div>
       <div id="logo" class="clip" data-start="0" data-duration="8" data-track-index="4">
         <img id="logo-img" src="assets/logo-rna.png" alt="RNA Manipulação Farmacêutica" />
       </div>
@@ -157,6 +164,7 @@
       // Assinatura: linha e logo.
       tl.fromTo("#line", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 1.0, ease: "power2.inOut" }, 3.3);
       tl.fromTo("#logo-img", { opacity: 0, scale: 0.86, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 1.1, ease: "back.out(1.6)" }, 3.6);
+      tl.fromTo("#sig", { opacity: 0, y: 12 }, { opacity: 0.9, y: 0, duration: 0.9, ease: "power2.out" }, 4.1);
       // Respiro final sutil no logo até o fim.
       tl.to("#logo-img", { scale: 1.03, duration: 3.2, ease: "sine.inOut" }, 4.8);
       // Hana: sobe e aparece, depois "respira" devagar.

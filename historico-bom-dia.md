@@ -1,0 +1,29 @@
+# Histórico do Bom Dia RNA
+
+Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/12/2026: segunda, quarta e sexta, às 9:00). Serve para não repetir frase, ideia central nem palavra-chave principal das últimas 8 semanas e para manter o rodízio de tom (inspiradora → provocativa → educativa). Linhas anteriores a 04/12/2026 vieram de `stories/*.json` (rotina antiga, sem tom nem interação registrados).
+
+| data | dia | tom | frase | interação |
+|---|---|---|---|---|
+| 2026-11-04 | quarta | — | Você merece o cuidado que oferece a todos. | — |
+| 2026-11-05 | quinta | — | Cuidar de si é um gesto de carinho diário. | — |
+| 2026-11-06 | sexta | — | Seu corpo agradece cada passo dado com amor. | — |
+| 2026-11-07 | sábado | — | Hoje, permita-se uma pausa feita de afeto. | — |
+| 2026-11-08 | domingo | — | Domingo é o abraço que a semana te devia. | — |
+| 2026-11-09 | segunda | — | A semana espera por você. Chegue com coragem. | — |
+| 2026-11-10 | terça | — | Beleza é o que floresce quando você se cuida. | — |
+| 2026-11-11 | quarta | — | Respire fundo. A calma também sabe seguir em frente. | — |
+| 2026-11-12 | quinta | — | Hoje a peteca não cai: no máximo, faz charme. | — |
+| 2026-11-13 | sexta | — | Olhe a semana com gratidão. E recalcule a rota. | — |
+| 2026-11-14 | sábado | — | Os melhores momentos cabem à mesa, entre quem a gente ama. | — |
+| 2026-11-16 | segunda | — | Segunda-feira pede o melhor de você: sua presença. | — |
+| 2026-11-17 | terça | — | Cuide de você como quem rega um jardim. | — |
+| 2026-11-18 | quarta | — | Pausar não é parar: é recarregar para seguir. | — |
+| 2026-11-19 | quinta | — | Quinta-feira: o salto pode cansar, a elegância não. | — |
+| 2026-11-20 | sexta | — | Ciência que enxerga o invisível para cuidar de cada vida. | — |
+| 2026-11-21 | sábado | — | Família é onde o tempo passa devagar e vale em dobro. | — |
+| 2026-11-23 | segunda | — | A semana abre as portas. Entre com determinação. | — |
+| 2026-11-25 | quarta | — | Desacelere um pouco. A alma também precisa de colo. | — |
+| 2026-11-27 | sexta | — | Feche a semana com orgulho e abra espaço para a próxima. | — |
+| 2026-11-30 | segunda | — | Há uma força serena em você. A semana precisa dela. | — |
+| 2026-12-02 | quarta | — | Um minuto de silêncio também é cuidado. | — |
+| 2026-12-04 | sexta | inspiradora | Equilíbrio é aproveitar o sábado e ainda gostar da segunda. | Água entre um brinde e outro, sono sem despertador. Qual é o seu segredo de equilíbrio no fim de semana? Responda no direct. |
