@@ -28,3 +28,4 @@ Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/1
 | 2026-12-02 | quarta | — | Um minuto de silêncio também é cuidado. | — |
 | 2026-12-04 | sexta | inspiradora | Equilíbrio é aproveitar o sábado e ainda gostar da segunda. | Água entre um brinde e outro, sono sem despertador. Qual é o seu segredo de equilíbrio no fim de semana? Responda no direct. |
 | 2026-12-07 | segunda | provocativa | Precisão não é sorte: é coragem que aprendeu a ter calma. (Dia do Cirurgião Plástico) | E você: que decisão vai tomar com calma e firmeza esta semana? Responda no direct. |
+| 2026-12-09 | quarta | educativa | A luz da manhã ensina seu corpo a hora de dormir. | Desafio: 10 minutos ao ar livre antes do almoço. Topa? Responda no direct. |
