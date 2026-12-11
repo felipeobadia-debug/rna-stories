@@ -29,3 +29,4 @@ Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/1
 | 2026-12-04 | sexta | inspiradora | Equilíbrio é aproveitar o sábado e ainda gostar da segunda. | Água entre um brinde e outro, sono sem despertador. Qual é o seu segredo de equilíbrio no fim de semana? Responda no direct. |
 | 2026-12-07 | segunda | provocativa | Precisão não é sorte: é coragem que aprendeu a ter calma. (Dia do Cirurgião Plástico) | E você: que decisão vai tomar com calma e firmeza esta semana? Responda no direct. |
 | 2026-12-09 | quarta | educativa | A luz da manhã ensina seu corpo a hora de dormir. | Desafio: 10 minutos ao ar livre antes do almoço. Topa? Responda no direct. |
+| 2026-12-11 | sexta | inspiradora | Leveza também se bebe: um copo d'água de cada vez. | Deixe uma garrafa à vista neste fim de semana. Desafio: quantos copos você bebe até domingo? Conte no direct. |
