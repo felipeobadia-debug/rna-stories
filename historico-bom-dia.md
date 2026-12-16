@@ -31,3 +31,4 @@ Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/1
 | 2026-12-09 | quarta | educativa | A luz da manhã ensina seu corpo a hora de dormir. | Desafio: 10 minutos ao ar livre antes do almoço. Topa? Responda no direct. |
 | 2026-12-11 | sexta | inspiradora | Leveza também se bebe: um copo d'água de cada vez. | Deixe uma garrafa à vista neste fim de semana. Desafio: quantos copos você bebe até domingo? Conte no direct. |
 | 2026-12-14 | segunda | provocativa | Esperar o momento certo também pode ser uma forma de adiar. | Qual decisão você vai parar de adiar esta semana? Responda no direct. |
+| 2026-12-16 | quarta | educativa | Seu corpo pede movimento: levante-se um pouco a cada hora. | Desafio: a cada hora de cadeira, 2 minutos de caminhada. Topa? Conte no direct. |
