@@ -35,3 +35,4 @@ Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/1
 | 2026-12-18 | sexta | inspiradora | Dezembro acelera tudo. O seu descanso não precisa correr. | Entre uma confraternização e outra, guarde uma noite para dormir cedo. Qual pausa você vai se dar neste fim de semana? Responda no direct. |
 | 2026-12-21 | segunda | provocativa | Você lembra do que faltou. E do que já superou? | Antes que o ano termine, reconheça uma conquista sua de 2026. Qual foi? Responda no direct. |
 | 2026-12-23 | quarta | educativa | Comer devagar dá tempo ao corpo de perceber que já basta. | Nas ceias de fim de ano, saboreie sem pressa: pouse os talheres entre uma garfada e outra. Topa o desafio? Conte no direct. |
+| 2026-12-25 | sexta | inspiradora | Neste Natal, o seu ritmo também merece um lugar à mesa. | Entre a ceia de ontem e o almoço de hoje, reserve um momento só seu. Qual é o seu ritual para curtir o feriado bem? Responda no direct. |
