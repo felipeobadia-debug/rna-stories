@@ -37,3 +37,4 @@ Registro de cada story de bom dia (rotina BOM DIA RNA, criada pelo Chefe em 03/1
 | 2026-12-23 | quarta | educativa | Comer devagar dá tempo ao corpo de perceber que já basta. | Nas ceias de fim de ano, saboreie sem pressa: pouse os talheres entre uma garfada e outra. Topa o desafio? Conte no direct. |
 | 2026-12-25 | sexta | inspiradora | Neste Natal, o seu ritmo também merece um lugar à mesa. | Entre a ceia de ontem e o almoço de hoje, reserve um momento só seu. Qual é o seu ritual para curtir o feriado bem? Responda no direct. |
 | 2026-12-28 | segunda | provocativa | Você quer um ano novo ou só um calendário novo? | A virada não precisa esperar o dia 1º. Que hábito você começa hoje, e não em janeiro? Responda no direct. |
+| 2026-12-30 | quarta | educativa | O sol do meio-dia é o mais intenso. Prefira a sombra. | Nas férias e na virada, deixe praia e passeios para o começo da manhã ou o fim da tarde. Qual é o seu cuidado com o sol? Responda no direct. |
